@@ -24,7 +24,7 @@ python3 -m venv .venv
 2. install scikit-learn
 
 ```bash
-pithon3 -m pip install scikit-learn
+python3 -m pip install scikit-learn
 ```
 
 
